@@ -86,9 +86,9 @@ Both `'named'` and `'qmark'` parameters style are supported. See `paramstyle` ab
 
 ## Further reading
 
-https://www.python.org/dev/peps/pep-0249/
-https://wiki.python.org/moin/DbApi3
-https://mail.python.org/mailman/listinfo/db-sig
+* https://www.python.org/dev/peps/pep-0249/
+* https://wiki.python.org/moin/DbApi3
+* https://mail.python.org/mailman/listinfo/db-sig
 
 [PEP-0249]: https://www.python.org/dev/peps/pep-0249/
 [#170]: https://github.com/tarantool/tarantool-python/issues/170
