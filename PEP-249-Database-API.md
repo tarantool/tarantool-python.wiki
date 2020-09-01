@@ -1,5 +1,3 @@
-# PEP 249 -- Database API 
-
 ## How to use 
 
 Simple example:
