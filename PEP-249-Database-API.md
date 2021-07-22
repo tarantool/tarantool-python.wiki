@@ -69,7 +69,7 @@ The [standard warning messages](https://www.python.org/dev/peps/pep-0249/#option
 
 #### Supported
 
-* "DB-API extension connection.<exception> used"
+* "DB-API extension connection.\<exception\> used"
 * "DB-API extension cursor.lastrowid used"
 
 #### Unsupported
