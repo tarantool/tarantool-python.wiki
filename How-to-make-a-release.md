@@ -11,6 +11,7 @@
 * Build, upload to **test.pypi.org**, verify.
   * Register on https://test.pypi.org/account/register/ to proceed with the next steps.
   * Invoke `python setup.py sdist` to create `dist/tarantool-X.Y.Z.tar.gz`.
+  * Install `wheel` package for Python.
   * Invoke `python setup.py bdist_wheel` to create `dist/tarantool-X.Y.Z-py3-none-any.whl`.
   * Verify it: `twine check dist/*`.
   * Perform a test upload and verify it:
