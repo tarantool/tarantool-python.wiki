@@ -12,8 +12,6 @@ Since all Fedora releases comes with in-built Python 3.10, we would not provide 
 docker run -it -v `pwd`:/output centos:7
 ```
 
-Download SRPM.
-
 ```bash
 yum install -y wget
 wget https://download-ib01.fedoraproject.org/pub/epel/8/Everything/SRPMS/Packages/p/python-dataclasses-0.8-3.el8.src.rpm
