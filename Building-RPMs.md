@@ -1,6 +1,6 @@
 Unfortunately, RPM infrastructure is not well-developed for Python packages due to `pip` presence.
 RPM packages that are required for `tarantool` Python module as dependencies are not always present in target system.
-So we built them manually.
+So we build them by ourselves.
 
 ## python3-dataclasses
 
