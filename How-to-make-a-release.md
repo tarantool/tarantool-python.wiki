@@ -1,3 +1,19 @@
+# How to make a release
+
+Since 0.10.0 ([PR #248](https://github.com/tarantool/tarantool-python/pull/248)) the publishing is automatic (see [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml)), so there is just a couple things have left that you should do manually.
+
+* Change `Unreleased` to new version in `CHANGELOG.md` (example: [PR #258](https://github.com/tarantool/tarantool-python/pull/258)).
+* Write release notes into `debian/changelog` file (example: [PR #258](https://github.com/tarantool/tarantool-python/pull/258)).
+* Merge these changes to the master branch.
+* Create and push an annotated tag: `git tag -a --cleanup verbatim X.Y.Z` and place release notes into the tag annotation.
+* Wait until (see [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml) succeeds.
+* Create [GitHub release](https://github.com/tarantool/tarantool-python/releases) from the tag.
+* Share the news in the [community](https://t.me/tarantoolru) and team chats!
+
+The guide below was used for manual deploy before 0.10.0. There are many useful tips there, so I leave it as is, just don't treat it as step-by-step guide for latest versions release.
+
+# How to make a release (old)
+
 * Write release notes based on unreleased changes in `CHANGELOG.md`.
   * Suggested sections are 'Overview', 'Breaking changes', 'New features', 'Bugfixes', 'Other'.
   * Features and bugfixes are about what a user can feel. Move code health activities such as improving testing or CI into its own section or 'Other' section.
