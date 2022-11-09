@@ -6,7 +6,7 @@ Since 0.10.0 ([PR #248](https://github.com/tarantool/tarantool-python/pull/248))
 * Write release notes into `debian/changelog` file (example: [PR #258](https://github.com/tarantool/tarantool-python/pull/258)).
 * Merge these changes to the master branch.
 * Create and push an annotated tag: `git tag -a --cleanup verbatim X.Y.Z` and place release notes into the tag annotation.
-* Wait until (see [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml) succeeds.
+* Wait until the [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml) succeeds.
 * Create [GitHub release](https://github.com/tarantool/tarantool-python/releases) from the tag.
 * Share the news in the [community](https://t.me/tarantoolru) and team chats!
 
