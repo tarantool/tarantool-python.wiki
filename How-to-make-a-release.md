@@ -1,6 +1,6 @@
 # How to make a release
 
-Since 0.10.0 ([PR #248](https://github.com/tarantool/tarantool-python/pull/248)) the publishing is automatic (see [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml)), so there is just a couple things have left that you should do manually.
+Since 0.10.0 ([PR #248](https://github.com/tarantool/tarantool-python/pull/248)) the publishing is automatic (see [packing action](https://github.com/tarantool/tarantool-python/actions/workflows/packing.yml)), so there is just a couple of things have left that you should do manually.
 
 * Change `Unreleased` to new version in `CHANGELOG.md` (example: [PR #258](https://github.com/tarantool/tarantool-python/pull/258)).
 * Write release notes into `debian/changelog` file (example: [PR #258](https://github.com/tarantool/tarantool-python/pull/258)).
